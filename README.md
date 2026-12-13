@@ -6,7 +6,7 @@ Toutes les créatures, techniques, types et noms sont originaux.
 ## Démarrage rapide (sans rien installer d'autre que Studio)
 
 1. Installer **Roblox Studio** : https://create.roblox.com/
-2. Ouvrir `Pokanime.rbxl` (fichier fourni) dans Studio.
+2. Générer la place avec `rojo build -o Pokanime.rbxl` (le `.rbxl` n'est pas versionné), puis l'ouvrir dans Studio.
 3. Appuyer sur **Play** (F5). Choisir un starter, marcher dans les hautes herbes vertes à l'est (Prairie) ou au nord après les torii (Forêt).
 4. Pour tester la sauvegarde en Studio : *Game Settings → Security → Enable Studio Access to API Services* (le jeu doit d'abord être publié). Sinon la sauvegarde reste en mémoire.
 
